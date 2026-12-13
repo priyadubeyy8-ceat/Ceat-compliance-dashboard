@@ -1,0 +1,1544 @@
+{
+ "rev": 7,
+ "site": {
+  "title": "CEAT’s Compliance Dashboard",
+  "loginSub": "Secretarial Department · Sign in to continue",
+  "note": "Please verify due dates against the current SEBI LODR timelines before relying on them.",
+  "alertEmail": "",
+  "guideDate": "13 Dec 2026",
+  "emailAlerts": false
+ },
+ "auth": {
+  "admin": {
+   "name": "Admin",
+   "salt": "5be2a7d0c3189f46",
+   "hash": "339c8dcde047384faf1739ccd6897ad638ff9d4d7570907267be053a5bc561f7"
+  }
+ },
+ "tabs": {
+  "home": {
+   "label": "Overview",
+   "on": true
+  },
+  "alert": {
+   "label": "Alerts",
+   "on": true
+  },
+  "fil": {
+   "label": "Filings Tracker"
+  },
+  "find": {
+   "label": "Filing Finder",
+   "on": true
+  }
+ },
+ "alerts": {
+  "warn": 15,
+  "urg": 3
+ },
+ "owners": [
+  "CS Team"
+ ],
+ "standards": [
+  {
+   "name": "Shareholding Pattern",
+   "reg": "Reg. 31(1)(b)",
+   "days": 21
+  },
+  {
+   "name": "Statement of Investor Complaints",
+   "reg": "Reg. 13(3)",
+   "days": 30,
+   "note": "30 days per the NSE compliance calendar (Integrated Filing – Governance). SEBI's text leaves the timeline to the Board's specification, so confirm against the current SEBI circular."
+  },
+  {
+   "name": "Corporate Governance Report",
+   "reg": "Reg. 27(2)(a)",
+   "days": 30,
+   "note": "30 days per the NSE compliance calendar (Integrated Filing – Governance). SEBI's text leaves the timeline to the Board's specification, so confirm against the current SEBI circular."
+  },
+  {
+   "name": "Depository Participant Certificate",
+   "reg": "Reg. 74(5)",
+   "days": 15,
+   "note": "15 days comes from older secondary sources; it was not in the current NSE calendar or SEBI text checked. Verify before relying on it."
+  },
+  {
+   "name": "Reconciliation of Share Capital Audit",
+   "reg": "SEBI D&P Regs.",
+   "days": 30,
+   "note": "30 days per the NSE compliance calendar. Regulation number to be verified."
+  },
+  {
+   "name": "Financial Results (Unaudited / Audited)",
+   "reg": "Reg. 33(3)",
+   "days": 45,
+   "daysQ4": 60,
+   "note": "Q1–Q3: 45 days; Q4 / annual audited: 60 days. Half-year (Q2) and year-end results must include statements of assets & liabilities and cash flows."
+  },
+  {
+   "name": "Related Party Transactions Disclosure",
+   "reg": "Reg. 23(9)",
+   "days": 45,
+   "daysQ4": 60,
+   "only": [
+    9,
+    3
+   ],
+   "note": "Half-yearly: filed on the date the half-year (Q2) and annual (Q4) results are published."
+  },
+  {
+   "name": "Secretarial Compliance Report",
+   "reg": "Reg. 24A(2)",
+   "days": 60,
+   "only": [
+    3
+   ],
+   "note": "Annual: within 60 days of the end of the financial year."
+  },
+  {
+   "name": "Statement of Deviation / Variation in funds",
+   "reg": "Reg. 32(1)",
+   "days": 45,
+   "note": "Quarterly, filed with the results (NSE: Integrated Filing – Financials). Applies only where it is relevant, e.g. funds raised through an issue; confirm."
+  }
+ ],
+ "filings": [
+  {
+   "id": 1,
+   "name": "Unaudited Financial Results – Q2 FY27",
+   "reg": "Reg. 33",
+   "due": "2026-11-14",
+   "owner": "CS Team",
+   "st": "Done"
+  },
+  {
+   "id": 2,
+   "name": "Shareholding Pattern – Q3 FY27",
+   "reg": "Reg. 31(1)(b)",
+   "due": "2027-01-21",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "21 days after quarter end"
+  },
+  {
+   "id": 3,
+   "name": "Statement of Investor Complaints – Q3 FY27",
+   "reg": "Reg. 13(3)",
+   "due": "2027-01-30",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "30 days after quarter end (NSE calendar) · falls on a Saturday – plan to file earlier"
+  },
+  {
+   "id": 4,
+   "name": "Corporate Governance Report – Q3 FY27",
+   "reg": "Reg. 27(2)(a)",
+   "due": "2027-01-30",
+   "owner": "CS Team",
+   "st": "In progress",
+   "rule": "30 days after quarter end (NSE calendar) · falls on a Saturday – plan to file earlier"
+  },
+  {
+   "id": 5,
+   "name": "Depository Participant Certificate – Q3",
+   "reg": "Reg. 74(5)",
+   "due": "2027-01-15",
+   "owner": "CS Team",
+   "st": "In progress",
+   "rule": "15 days after quarter end · timeline to be verified"
+  },
+  {
+   "id": 6,
+   "name": "Prior intimation – Board meeting for Q3 results",
+   "reg": "Reg. 29",
+   "due": "2027-02-09",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "At least 2 working days before the meeting, excluding the intimation and meeting dates. 9 Feb is the latest date if the meeting is Fri 12 Feb 2027 — reset once the meeting date is fixed (check exchange holidays)"
+  },
+  {
+   "id": 7,
+   "name": "Unaudited Financial Results – Q3 FY27",
+   "reg": "Reg. 33(3)(a)",
+   "due": "2027-02-14",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "45 days after quarter end · falls on a Sunday – plan to file earlier"
+  },
+  {
+   "id": 8,
+   "name": "Statement of Deviation / Variation in funds",
+   "reg": "Reg. 32(1)",
+   "due": "2027-02-14",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "45 days after quarter end · only if applicable · falls on a Sunday"
+  },
+  {
+   "id": 9,
+   "name": "Audited Financial Results – Q4 / FY27",
+   "reg": "Reg. 33(3)(d)",
+   "due": "2027-05-30",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "60 days after year end · falls on a Sunday – plan to file earlier"
+  },
+  {
+   "id": 10,
+   "name": "Related Party Transactions Disclosure – half-year ended 31 Mar 2027",
+   "reg": "Reg. 23(9)",
+   "due": "2027-05-30",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "On the date the annual results are published (60 days after year end)"
+  },
+  {
+   "id": 11,
+   "name": "Secretarial Compliance Report – FY27",
+   "reg": "Reg. 24A(2)",
+   "due": "2027-05-30",
+   "owner": "CS Team",
+   "st": "Not started",
+   "rule": "Within 60 days of the end of the financial year · falls on a Sunday"
+  }
+ ],
+ "kb": [
+  {
+   "t": "Quarterly filings",
+   "c": "Periodic filings",
+   "k": [
+    "quarterly",
+    "quarter",
+    "periodic",
+    "every quarter",
+    "quarter end"
+   ],
+   "f": [
+    {
+     "name": "Shareholding Pattern",
+     "reg": "Reg. 31(1)(b)",
+     "timeline": "Within 21 days of the end of each quarter",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Statement of Investor Complaints",
+     "reg": "Reg. 13(3)",
+     "timeline": "30 days from quarter end per the NSE calendar (Integrated Filing – Governance); SEBI's text leaves it to the Board's specification, so confirm in the current circular",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Corporate Governance Report",
+     "reg": "Reg. 27(2)(a)",
+     "timeline": "30 days from quarter end per the NSE calendar (Integrated Filing – Governance); SEBI's text leaves it to the Board's specification, so confirm in the current circular",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Financial results with Limited Review report",
+     "reg": "Reg. 33(3)(a)",
+     "timeline": "Within 45 days of quarter end, other than the last quarter",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Statement of Deviation / Variation in funds",
+     "reg": "Reg. 32",
+     "timeline": "Quarterly, filed with the results (45 days per the NSE calendar). Applies only where relevant, e.g. funds raised through an issue",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Reconciliation of Share Capital Audit report",
+     "reg": "SEBI D&P Regs.",
+     "timeline": "Within 30 days of quarter end (NSE calendar); regulation number to be verified",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Depository Participant certificate",
+     "reg": "Reg. 74(5)",
+     "timeline": "15 days from quarter end is reported by older secondary sources; not found in the current NSE calendar or SEBI text checked. Verify",
+     "days": null,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Half-yearly filings",
+   "c": "Periodic filings",
+   "k": [
+    "half yearly",
+    "half year",
+    "half-yearly",
+    "six months",
+    "six monthly",
+    "h1",
+    "h2"
+   ],
+   "f": [
+    {
+     "name": "Related Party Transactions disclosure",
+     "reg": "Reg. 23(9)",
+     "timeline": "Every six months, on the date the standalone and consolidated half-year / annual results are published",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Statement of assets & liabilities and cash flows",
+     "reg": "Reg. 33(3)(f)",
+     "timeline": "Included, by way of note, with the half-year results",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Compliance certificate on share transfer facility",
+     "reg": "Reg. 7(3)",
+     "timeline": "No longer required: the clause is marked omitted w.e.f. 13.12.2024",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "PCS certificate on transfer of securities",
+     "reg": "Reg. 40(9)/(10)",
+     "timeline": "One secondary source says it was omitted w.e.f. 13.12.2024; not confirmed in SEBI's text. Verify before dropping it",
+     "days": null,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Annual filings",
+   "c": "Periodic filings",
+   "k": [
+    "annual",
+    "yearly",
+    "year end",
+    "financial year end",
+    "every year"
+   ],
+   "f": [
+    {
+     "name": "Audited annual financial results",
+     "reg": "Reg. 33(3)(d)",
+     "timeline": "Within 60 days of the end of the financial year",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Secretarial Compliance Report",
+     "reg": "Reg. 24A(2)",
+     "timeline": "Within 60 days of the end of the financial year",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Annual Report",
+     "reg": "Reg. 34(1)",
+     "timeline": "On or before the day dispatch to shareholders starts",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Business Responsibility & Sustainability Report (BRSR)",
+     "reg": "Reg. 34(2)(f)",
+     "timeline": "With the Annual Report; applies to the top 1,000 listed entities by market capitalisation. Confirm applicability",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Annual disclosure – large entity",
+     "reg": "NSE compliance calendar",
+     "timeline": "Within 45 days of the end of the financial year. Applicability to be confirmed",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Related Party Transactions disclosure (second half-year)",
+     "reg": "Reg. 23(9)",
+     "timeline": "With the annual results (60 days of year end)",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Voting results of the AGM",
+     "reg": "Reg. 44(3)",
+     "timeline": "Within 2 working days of the conclusion of the meeting",
+     "days": 2,
+     "src": "S",
+     "wd": true
+    }
+   ]
+  },
+  {
+   "t": "Annual Report and BRSR",
+   "c": "Periodic filings",
+   "k": [
+    "annual report",
+    "brsr",
+    "sustainability",
+    "business responsibility"
+   ],
+   "f": [
+    {
+     "name": "Annual Report to the exchanges",
+     "reg": "Reg. 34(1)",
+     "timeline": "On or before the day dispatch to shareholders starts",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Business Responsibility & Sustainability Report",
+     "reg": "Reg. 34(2)(f)",
+     "timeline": "With the Annual Report; top 1,000 listed entities by market capitalisation. Confirm applicability",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Secretarial Compliance Report",
+   "c": "Periodic filings",
+   "k": [
+    "secretarial compliance",
+    "24a",
+    "secretarial audit"
+   ],
+   "f": [
+    {
+     "name": "Secretarial Compliance Report",
+     "reg": "Reg. 24A(2)",
+     "timeline": "Within 60 days of the end of each financial year",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Related party transactions",
+   "c": "Periodic filings",
+   "k": [
+    "related party",
+    "rpt",
+    "related parties"
+   ],
+   "f": [
+    {
+     "name": "Related Party Transactions disclosure",
+     "reg": "Reg. 23(9)",
+     "timeline": "Every six months, on the date the standalone and consolidated results are published",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Large entity disclosures",
+   "c": "Periodic filings",
+   "k": [
+    "large entity",
+    "large corporate"
+   ],
+   "f": [
+    {
+     "name": "Initial disclosure – large entity",
+     "reg": "NSE compliance calendar",
+     "timeline": "Within 30 days from the beginning of the financial year. Applicability to be confirmed",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Annual disclosure – large entity",
+     "reg": "NSE compliance calendar",
+     "timeline": "Within 45 days of the end of the financial year. Applicability to be confirmed",
+     "days": null,
+     "src": "N"
+    }
+   ]
+  },
+  {
+   "t": "Board meeting – prior intimation and outcome",
+   "c": "Board meetings & results",
+   "k": [
+    "board meeting",
+    "board meetings",
+    "meeting of the board",
+    "prior intimation",
+    "intimation"
+   ],
+   "f": [
+    {
+     "name": "Prior intimation of Board meeting",
+     "reg": "Reg. 29",
+     "timeline": "At least 2 working days before the meeting, excluding the intimation and meeting dates",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Outcome of Board Meeting",
+     "reg": "Reg. 30(6)",
+     "timeline": "Within 30 minutes of the closure of the Board meeting (Reg. 30(6))",
+     "days": 0,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Financial results",
+   "c": "Board meetings & results",
+   "k": [
+    "result",
+    "results",
+    "financial results",
+    "limited review",
+    "unaudited",
+    "audited",
+    "q1",
+    "q2",
+    "q3",
+    "q4"
+   ],
+   "f": [
+    {
+     "name": "Prior intimation of Board meeting",
+     "reg": "Reg. 29",
+     "timeline": "At least 2 working days before the meeting, excluding the intimation and meeting dates",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Financial results with Limited Review / Auditor's report",
+     "reg": "Reg. 33(3)",
+     "timeline": "Within 45 days of quarter end; annual audited results within 60 days of year end",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Outcome of Board Meeting",
+     "reg": "Reg. 30(6)",
+     "timeline": "Within 30 minutes of the closure of the Board meeting (Reg. 30(6))",
+     "days": 0,
+     "src": "S"
+    },
+    {
+     "name": "Statement of assets & liabilities and cash flows (half-year)",
+     "reg": "Reg. 33(3)(f)",
+     "timeline": "Included, by way of note, with the half-year results",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Dividend and record date",
+   "c": "Board meetings & results",
+   "k": [
+    "dividend",
+    "interim dividend",
+    "final dividend",
+    "record date",
+    "book closure"
+   ],
+   "f": [
+    {
+     "name": "Prior intimation of Board meeting",
+     "reg": "Reg. 29",
+     "timeline": "At least 2 working days before the meeting, excluding the intimation and meeting dates",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Outcome of Board Meeting (dividend)",
+     "reg": "Reg. 30, Sch. III Part A Para 4",
+     "timeline": "Within 30 minutes of the closure of the Board meeting (Reg. 30(6))",
+     "days": 0,
+     "src": "S"
+    },
+    {
+     "name": "Intimation of record date",
+     "reg": "Reg. 42(2)",
+     "timeline": "At least 3 working days before the record date, excluding the intimation and record dates (7 working days for Reg. 37 schemes)",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Bonus, split, buyback, issue or forfeiture of securities",
+   "c": "Securities & corporate actions",
+   "k": [
+    "bonus",
+    "split",
+    "sub division",
+    "subdivision",
+    "consolidation",
+    "buyback",
+    "buy back",
+    "issue of shares",
+    "forfeiture",
+    "allotment",
+    "issue of securities"
+   ],
+   "f": [
+    {
+     "name": "Prior intimation of Board meeting",
+     "reg": "Reg. 29",
+     "timeline": "At least 2 working days before the meeting, excluding the intimation and meeting dates",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Outcome of Board Meeting",
+     "reg": "Reg. 30, Sch. III Part A Para 4",
+     "timeline": "Within 30 minutes of the closure of the Board meeting (Reg. 30(6))",
+     "days": 0,
+     "src": "S"
+    },
+    {
+     "name": "Disclosure of issue / forfeiture, split, consolidation, buyback",
+     "reg": "Sch. III Part A Para 2",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Shareholding pattern on capital restructuring",
+     "reg": "Reg. 31(1)(c)",
+     "timeline": "Within 10 days of a change in paid-up capital of more than 2%",
+     "days": 10,
+     "src": "S"
+    },
+    {
+     "name": "In-principle approval of the stock exchange(s)",
+     "reg": "Reg. 28(1)",
+     "timeline": "Before issuing the securities",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Filings under SEBI Buyback Regulations",
+     "reg": "SEBI Buyback Regs.",
+     "timeline": "Per those Regulations — not checked in this guide. Verify",
+     "days": null,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Fund raising",
+   "c": "Securities & corporate actions",
+   "k": [
+    "fund raising",
+    "fund",
+    "raise",
+    "qip",
+    "preferential",
+    "rights issue",
+    "rights",
+    "ipo",
+    "fpo",
+    "commercial paper",
+    "money market"
+   ],
+   "f": [
+    {
+     "name": "Prior intimation of Board meeting (fund raising)",
+     "reg": "Reg. 29",
+     "timeline": "At least 2 working days before the meeting. A secondary source says money-market instruments such as commercial paper are also covered; verify",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Outcome of Board Meeting (fund raising)",
+     "reg": "Reg. 30(6)",
+     "timeline": "Within 30 minutes of the closure of the Board meeting (Reg. 30(6))",
+     "days": 0,
+     "src": "S"
+    },
+    {
+     "name": "Statement of Deviation / Monitoring Agency report",
+     "reg": "Reg. 32",
+     "timeline": "Quarterly, filed with the results (45 days per the NSE calendar), while it applies",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "In-principle approval of the stock exchange(s)",
+     "reg": "Reg. 28(1)",
+     "timeline": "Before issuing the securities",
+     "days": null,
+     "src": "N"
+    }
+   ]
+  },
+  {
+   "t": "Merger, demerger, acquisition, sale of a unit",
+   "c": "Securities & corporate actions",
+   "k": [
+    "merger",
+    "amalgamation",
+    "acquisition",
+    "acquire",
+    "scheme",
+    "demerger",
+    "takeover",
+    "sale of unit",
+    "sale of subsidiary",
+    "slump sale"
+   ],
+   "f": [
+    {
+     "name": "Disclosure of acquisition, merger, demerger, sale",
+     "reg": "Sch. III Part A Para 1",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Draft scheme to the exchanges",
+     "reg": "Reg. 37(2)",
+     "timeline": "Obtain the exchange's observation / no-objection letter before filing the scheme with a court or tribunal",
+     "days": null,
+     "src": "N"
+    }
+   ]
+  },
+  {
+   "t": "Voluntary delisting",
+   "c": "Securities & corporate actions",
+   "k": [
+    "delist",
+    "delisting",
+    "voluntary delisting"
+   ],
+   "f": [
+    {
+     "name": "Prior intimation of Board meeting",
+     "reg": "Reg. 29",
+     "timeline": "At least 2 working days before the meeting, excluding the intimation and meeting dates",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Outcome of Board Meeting (voluntary delisting)",
+     "reg": "Sch. III Part A Para 4",
+     "timeline": "Within 30 minutes of the closure of the Board meeting (Reg. 30(6))",
+     "days": 0,
+     "src": "S"
+    },
+    {
+     "name": "Delisting regulations",
+     "reg": "SEBI Delisting Regs.",
+     "timeline": "Not checked in this guide. Verify",
+     "days": null,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Agreements and joint ventures",
+   "c": "Securities & corporate actions",
+   "k": [
+    "agreement",
+    "agreements",
+    "joint venture",
+    "jv",
+    "shareholder agreement",
+    "binding agreement",
+    "mou"
+   ],
+   "f": [
+    {
+     "name": "Binding agreements outside the normal course (shareholders, JV, media)",
+     "reg": "Sch. III Part A Para 5",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Agreements affecting management or control",
+     "reg": "Sch. III Part A Para 5A",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Other agreements / changes to them",
+     "reg": "Sch. III Part B Para 5",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Amendment of Memorandum or Articles",
+   "c": "Securities & corporate actions",
+   "k": [
+    "memorandum",
+    "articles",
+    "moa",
+    "aoa",
+    "amend articles",
+    "articles of association"
+   ],
+   "f": [
+    {
+     "name": "Amendment to Memorandum / Articles, in brief",
+     "reg": "Sch. III Part A Para 14",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Change of registered office or name",
+   "c": "Securities & corporate actions",
+   "k": [
+    "registered office",
+    "change of name",
+    "name change",
+    "change name"
+   ],
+   "f": [
+    {
+     "name": "No specific Schedule III item found",
+     "reg": "Reg. 30",
+     "timeline": "Not listed in Schedule III Parts A or B in the text read. Check the full text and Companies Act requirements. Verify",
+     "days": null,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Appointment of director, KMP or senior management",
+   "c": "Directors & management",
+   "k": [
+    "appoint",
+    "appointed",
+    "appointment",
+    "director",
+    "kmp",
+    "key managerial",
+    "ceo",
+    "cfo",
+    "managing director",
+    "whole time director",
+    "senior management",
+    "company secretary",
+    "compliance officer"
+   ],
+   "f": [
+    {
+     "name": "Disclosure of change in director / KMP / senior management / compliance officer",
+     "reg": "Sch. III Part A Para 7",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Form DIR-12 (ROC)",
+     "reg": "Companies Act, 2013",
+     "timeline": "Within 30 days of the event — not re-checked. Verify",
+     "days": 30,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Resignation or cessation of director or KMP",
+   "c": "Directors & management",
+   "k": [
+    "resign",
+    "resigned",
+    "resignation",
+    "cessation",
+    "cease",
+    "retire",
+    "retirement",
+    "removal",
+    "independent director"
+   ],
+   "f": [
+    {
+     "name": "Resignation of Independent Director – reasons and confirmation",
+     "reg": "Sch. III Part A Para 7B",
+     "timeline": "Within 7 days from the date of resignation",
+     "days": 7,
+     "src": "S"
+    },
+    {
+     "name": "Resignation of KMP / senior management / compliance officer / other director",
+     "reg": "Sch. III Part A Para 7C",
+     "timeline": "Within 7 days from the date the resignation takes effect",
+     "days": 7,
+     "src": "S"
+    },
+    {
+     "name": "Form DIR-12 (ROC)",
+     "reg": "Companies Act, 2013",
+     "timeline": "Within 30 days of the event — not re-checked. Verify",
+     "days": 30,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Auditor appointment or resignation",
+   "c": "Directors & management",
+   "k": [
+    "auditor",
+    "auditors",
+    "statutory auditor",
+    "audit firm"
+   ],
+   "f": [
+    {
+     "name": "Auditor resignation – reasons",
+     "reg": "Sch. III Part A Para 7A",
+     "timeline": "Within 24 hours of receiving the reasons from the auditor",
+     "days": 1,
+     "src": "S"
+    },
+    {
+     "name": "Auditor appointment / change",
+     "reg": "Sch. III Part A Para 7",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Form ADT-3 (on resignation)",
+     "reg": "Companies Act s.140(2)",
+     "timeline": "Within 30 days of resignation — not re-checked. Verify",
+     "days": 30,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "MD / CEO unavailable",
+   "c": "Directors & management",
+   "k": [
+    "unavailable",
+    "incapacitated",
+    "incapacity",
+    "md unavailable",
+    "ceo unavailable"
+   ],
+   "f": [
+    {
+     "name": "MD / CEO unavailable for over 45 days in a rolling 90 days",
+     "reg": "Sch. III Part A Para 7D",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Registrar and share transfer agent (RTA)",
+   "c": "Directors & management",
+   "k": [
+    "rta",
+    "registrar",
+    "share transfer agent",
+    "sta",
+    "change of rta"
+   ],
+   "f": [
+    {
+     "name": "Appointment or discontinuation of RTA",
+     "reg": "Sch. III Part A Para 8",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Intimation of appointment of Share Transfer Agent",
+     "reg": "Reg. 7(5)",
+     "timeline": "Within 7 days of the agreement with the RTA",
+     "days": 7,
+     "src": "N"
+    }
+   ]
+  },
+  {
+   "t": "AGM, EGM and voting",
+   "c": "Shareholders & meetings",
+   "k": [
+    "agm",
+    "egm",
+    "general meeting",
+    "voting",
+    "e voting",
+    "evoting",
+    "postal ballot",
+    "scrutinizer",
+    "scrutiniser"
+   ],
+   "f": [
+    {
+     "name": "Notice of the meeting / documents sent to shareholders",
+     "reg": "Sch. III Part A Para 12",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Proceedings of the AGM / EGM",
+     "reg": "Sch. III Part A Para 13",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Voting results of the meeting",
+     "reg": "Reg. 44(3)",
+     "timeline": "Within 2 working days of the conclusion of the meeting",
+     "days": 2,
+     "src": "S",
+     "wd": true
+    },
+    {
+     "name": "Annual Report (for the AGM)",
+     "reg": "Reg. 34(1)",
+     "timeline": "On or before the day dispatch to shareholders starts",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Notice of the meeting under the Companies Act",
+     "reg": "Companies Act",
+     "timeline": "At least 21 clear days before the meeting — not re-checked. Verify",
+     "days": null,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Notices and circulars to shareholders or creditors",
+   "c": "Shareholders & meetings",
+   "k": [
+    "circular",
+    "notice to shareholders",
+    "letter to shareholders",
+    "call letter",
+    "creditors"
+   ],
+   "f": [
+    {
+     "name": "Notices, call letters, resolutions, circulars",
+     "reg": "Sch. III Part A Para 12",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Analyst / investor meets and earnings calls",
+   "c": "Shareholders & meetings",
+   "k": [
+    "analyst",
+    "investor meet",
+    "earnings call",
+    "conference call",
+    "analyst meet",
+    "institutional investor",
+    "transcript",
+    "presentation"
+   ],
+   "f": [
+    {
+     "name": "Schedule of analyst / institutional investor meets",
+     "reg": "Sch. III Part A Para 15(a)",
+     "timeline": "At least 2 working days in advance; presentations before the meet",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Audio recording of the call",
+     "reg": "Sch. III Part A Para 15(b)",
+     "timeline": "Before the next trading day or within 24 hours, whichever is earlier",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Video recording of the call",
+     "reg": "Sch. III Part A Para 15(b)",
+     "timeline": "Within 48 hours",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Transcript of the call",
+     "reg": "Sch. III Part A Para 15(b)",
+     "timeline": "Within 5 working days",
+     "days": 5,
+     "src": "S",
+     "wd": true
+    }
+   ]
+  },
+  {
+   "t": "Credit rating",
+   "c": "Events & regulatory matters",
+   "k": [
+    "credit rating",
+    "rating",
+    "rating upgrade",
+    "rating downgrade",
+    "ratings"
+   ],
+   "f": [
+    {
+     "name": "New or revised credit rating",
+     "reg": "Sch. III Part A Para 3",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Fraud, default or arrest",
+   "c": "Events & regulatory matters",
+   "k": [
+    "fraud",
+    "default",
+    "defaults",
+    "arrest",
+    "embezzlement",
+    "misappropriation"
+   ],
+   "f": [
+    {
+     "name": "Fraud or default by the company, promoters, directors, KMP or senior management; arrests",
+     "reg": "Sch. III Part A Para 6",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Fraud or default by employees",
+     "reg": "Sch. III Part B Para 9",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Delay or default in paying fines, penalties or dues to authorities",
+     "reg": "Sch. III Part B Para 13",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Loan restructuring and one-time settlement",
+   "c": "Events & regulatory matters",
+   "k": [
+    "restructuring",
+    "resolution plan",
+    "one time settlement",
+    "ots",
+    "loan restructuring",
+    "bank loan"
+   ],
+   "f": [
+    {
+     "name": "Bank loan resolution plan or restructuring, in stages",
+     "reg": "Sch. III Part A Para 9",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "One-time settlement with a bank",
+     "reg": "Sch. III Part A Para 10",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Insolvency and winding up",
+   "c": "Events & regulatory matters",
+   "k": [
+    "insolvency",
+    "nclt",
+    "cirp",
+    "winding up",
+    "liquidation",
+    "bankruptcy",
+    "ibc"
+   ],
+   "f": [
+    {
+     "name": "Winding-up petition by any party or creditor",
+     "reg": "Sch. III Part A Para 11",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Corporate insolvency resolution process events",
+     "reg": "Sch. III Part A Para 16",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Fines, penalties and regulatory action",
+   "c": "Events & regulatory matters",
+   "k": [
+    "fine",
+    "fines",
+    "penalty",
+    "penalties",
+    "penalised",
+    "debarment",
+    "suspension",
+    "warning",
+    "search",
+    "seizure",
+    "raid",
+    "investigation"
+   ],
+   "f": [
+    {
+     "name": "Suspension, fine, debarment, warning and similar action",
+     "reg": "Sch. III Part A Para 20",
+     "timeline": "Within 24 hours for fines of ₹1 lakh or more (sectoral regulator) or ₹10 lakh or more (other authority). The text points to quarterly disclosure for smaller fines — confirm",
+     "days": 1,
+     "src": "S"
+    },
+    {
+     "name": "Search, seizure, re-opening of accounts or investigation by authorities",
+     "reg": "Sch. III Part A Para 19",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Forensic audit and media statements",
+   "c": "Events & regulatory matters",
+   "k": [
+    "forensic",
+    "forensic audit",
+    "social media",
+    "media statement",
+    "media"
+   ],
+   "f": [
+    {
+     "name": "Initiation of a forensic audit, and its final report",
+     "reg": "Sch. III Part A Para 17",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Material statements by insiders on media not already public",
+     "reg": "Sch. III Part A Para 18",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Litigation and disputes",
+   "c": "Events & regulatory matters",
+   "k": [
+    "litigation",
+    "court",
+    "case",
+    "lawsuit",
+    "dispute",
+    "disputes",
+    "arbitration"
+   ],
+   "f": [
+    {
+     "name": "Pending litigation or disputes with impact",
+     "reg": "Sch. III Part B Para 8",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Voluntary revision of financial statements",
+   "c": "Events & regulatory matters",
+   "k": [
+    "revision",
+    "revise financial statements",
+    "revised accounts",
+    "section 131"
+   ],
+   "f": [
+    {
+     "name": "Voluntary revision of financial statements (Companies Act s.131)",
+     "reg": "Sch. III Part A Para 21",
+     "timeline": "Reg. 30(6): within 30 minutes of the Board meeting's closure if decided there; otherwise 12 hours (event within the company) or 24 hours (event outside it). Some paragraphs set their own timeline.",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Production, capacity, products and disruptions",
+   "c": "Business & operations",
+   "k": [
+    "production",
+    "commercial production",
+    "capacity",
+    "product launch",
+    "new product",
+    "launch",
+    "strike",
+    "lockout",
+    "natural calamity",
+    "flood",
+    "earthquake",
+    "force majeure",
+    "disruption",
+    "plant shutdown"
+   ],
+   "f": [
+    {
+     "name": "Commencement or postponement of commercial production",
+     "reg": "Sch. III Part B Para 1",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Capacity addition or product launch",
+     "reg": "Sch. III Part B Para 3",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Operational disruption from natural calamity, force majeure, strike or lockout",
+     "reg": "Sch. III Part B Para 6",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Orders, tie-ups and new lines of business",
+   "c": "Business & operations",
+   "k": [
+    "order",
+    "orders",
+    "tie up",
+    "tie-up",
+    "new business",
+    "line of business",
+    "closure of unit",
+    "closure of subsidiary",
+    "contract"
+   ],
+   "f": [
+    {
+     "name": "Strategic tie-ups, new lines of business, unit / subsidiary closure",
+     "reg": "Sch. III Part B Para 2",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Orders awarded, received, amended or terminated outside the normal course",
+     "reg": "Sch. III Part B Para 4",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Licences and regulatory changes",
+   "c": "Business & operations",
+   "k": [
+    "licence",
+    "license",
+    "approval",
+    "withdrawal of licence",
+    "regulatory change",
+    "change in regulation"
+   ],
+   "f": [
+    {
+     "name": "Grant, withdrawal, surrender or suspension of key licences or approvals",
+     "reg": "Sch. III Part B Para 12",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Effects of changes in the regulatory framework",
+     "reg": "Sch. III Part B Para 7",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "ESOP / ESPS",
+   "c": "Business & operations",
+   "k": [
+    "esop",
+    "esps",
+    "stock option",
+    "stock options",
+    "employee stock"
+   ],
+   "f": [
+    {
+     "name": "Options to purchase securities, including ESOP / ESPS schemes",
+     "reg": "Sch. III Part B Para 10",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Guarantees, indemnities and sureties",
+   "c": "Business & operations",
+   "k": [
+    "guarantee",
+    "guarantees",
+    "indemnity",
+    "surety",
+    "corporate guarantee"
+   ],
+   "f": [
+    {
+     "name": "Guarantees, indemnities or sureties for third parties",
+     "reg": "Sch. III Part B Para 11",
+     "timeline": "Reg. 30(6) timelines. Disclose only if material under the Reg. 30(4) guidelines. ",
+     "days": null,
+     "src": "S"
+    }
+   ]
+  },
+  {
+   "t": "Listed debt securities (NCDs)",
+   "c": "Debt-listed securities",
+   "k": [
+    "ncd",
+    "ncds",
+    "debenture",
+    "debentures",
+    "listed debt",
+    "non convertible",
+    "debt securities",
+    "interest payment",
+    "redemption",
+    "debt record date"
+   ],
+   "f": [
+    {
+     "name": "Financial results (debt-listed entity)",
+     "reg": "Reg. 52",
+     "timeline": "Within 45 days of quarter end; annual within 60 days of year end",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Prior intimation of Board meeting (debt)",
+     "reg": "Reg. 50(1)",
+     "timeline": "At least 2 working days before the meeting, excluding the intimation and meeting dates",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Record date for debt securities",
+     "reg": "Reg. 60(2)",
+     "timeline": "At least 3 working days before the record date",
+     "days": null,
+     "src": "S"
+    },
+    {
+     "name": "Certificate that payment obligations were met",
+     "reg": "Reg. 57 / SEBI circular",
+     "timeline": "Within one working day of the payment falling due (NSE debt calendar)",
+     "days": 1,
+     "src": "N",
+     "wd": true
+    },
+    {
+     "name": "Line items and asset cover with the results",
+     "reg": "Reg. 52(4), Reg. 54",
+     "timeline": "With the financial results. Asset cover relates to secured debt — confirm applicability to CEAT's NCD",
+     "days": null,
+     "src": "N"
+    },
+    {
+     "name": "Annual Report (debt-listed entity)",
+     "reg": "Reg. 53(2)",
+     "timeline": "With the AGM notice, not later than the start of dispatch (NSE debt calendar)",
+     "days": null,
+     "src": "N"
+    }
+   ]
+  },
+  {
+   "t": "Trading window and UPSI",
+   "c": "Insider trading & promoters",
+   "k": [
+    "trading window",
+    "insider",
+    "upsi",
+    "insider trading"
+   ],
+   "f": [
+    {
+     "name": "Trading window closure",
+     "reg": "SEBI PIT Regs., Sch. B",
+     "timeline": "Closed from quarter end until 48 hours after results. BSE reportedly accepts the closure intimation through single XBRL filing from 7 Mar 2026. Verify",
+     "days": null,
+     "src": "U"
+    }
+   ]
+  },
+  {
+   "t": "Promoter pledge or encumbrance",
+   "c": "Insider trading & promoters",
+   "k": [
+    "pledge",
+    "encumbrance",
+    "promoter pledge",
+    "invoke pledge"
+   ],
+   "f": [
+    {
+     "name": "Disclosure of promoter pledge / encumbrance",
+     "reg": "SEBI SAST Regs. Reg. 31",
+     "timeline": "About 7 working days — not checked in this guide. Verify",
+     "days": 7,
+     "src": "U",
+     "wd": true
+    }
+   ]
+  }
+ ]
+}
